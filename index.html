@@ -1,0 +1,549 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Steel balance / handpan workshop</title>
+    <meta
+      name="description"
+      content="Мастерская хэндпанов в темной эстетике: изготовление, настройка, ремонт и заказ инструмента любого строя."
+    />
+    <link rel="stylesheet" href="./styles.css?v=44" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Steel Balance">
+        <img class="brand-logo" src="./assets/steel-balance-logo.png" alt="" />
+        <span class="brand-name">Steel balance / handpan workshop</span>
+        <span class="brand-hover">Steel balance / handpan workshop</span>
+      </a>
+      <nav class="site-nav" aria-label="Навигация">
+        <a href="./atelier.html">Мастерская</a>
+        <a href="#instruments">Хэндпаны</a>
+        <a href="#video">Видео</a>
+        <a href="#clients">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <button class="sound-toggle" type="button" aria-pressed="false" aria-label="Включить фоновый трек">
+        <span>Sound</span>
+        <strong>Off</strong>
+      </button>
+      <a class="nav-cta" href="#custom">Заказать</a>
+    </header>
+
+    <audio id="bgTrack" loop preload="metadata">
+      <source src="./assets/hero-video.mp4?v=7" type="video/mp4" />
+    </audio>
+
+    <main id="top">
+      <section class="hero-video" aria-labelledby="heroTitle">
+        <video autoplay muted loop playsinline poster="" aria-hidden="true">
+          <source src="./assets/hero-video.mp4?v=7" type="video/mp4" />
+        </video>
+        <div class="hero-fallback" aria-hidden="true"></div>
+        <div class="hero-grain" aria-hidden="true"></div>
+        <div class="hero-bottom">
+          <h1 id="heroTitle">Handpan workshop</h1>
+        </div>
+      </section>
+
+      <section class="case-meta" aria-label="Кратко о мастерской">
+        <div>
+          <span>Работа</span>
+          <strong>Ковка / строй / ремонт</strong>
+        </div>
+        <div>
+          <span>Срок</span>
+          <strong>30–45 дней</strong>
+        </div>
+        <div>
+          <span>Строй</span>
+          <strong>Любой под заказ</strong>
+        </div>
+      </section>
+
+      <section class="about" id="atelier">
+        <div class="section-label">/ 02 · О мастерской</div>
+        <div class="about-copy">
+          <video class="about-video" autoplay muted loop playsinline aria-label="Процесс изготовления хэндпана">
+            <source src="./assets/about-video.mp4?v=2" type="video/mp4" />
+          </video>
+          <p>
+            Малые партии, ручная ковка и настройка каждой ноты на слух.
+          </p>
+        </div>
+        <button
+          class="info-pin about-pin"
+          type="button"
+          aria-label="Заметка о прослушивании"
+          data-tooltip="Мастерская открыта для прослушивания. Можно прийти и выбрать строй телом, а не по таблице."
+        >
+          i
+        </button>
+      </section>
+
+      <section class="workshop-strip" aria-label="Процесс">
+        <article>
+          <span>01</span>
+          <h3>Форма</h3>
+          <p>Вытягиваем купол, выравниваем поле и снимаем напряжение металла.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Огонь</h3>
+          <p>Закалка и отпуск дают поверхности стабильный отклик и плотный сустейн.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Настройка</h3>
+          <p>Каждая нота сводится по основному тону, октаве и квинте.</p>
+        </article>
+      </section>
+
+      <section class="catalog" id="instruments">
+        <div class="catalog-heading">
+          <p class="kicker">available voices</p>
+          <h2>Хэндпаны в наличии</h2>
+        </div>
+        <div class="catalog-row-head" aria-hidden="true">
+          <span>Инструмент</span>
+          <span>Строй</span>
+          <span>Действие</span>
+        </div>
+        <div class="hang-grid">
+          <article
+            class="hang-card"
+            data-index="HF / 001"
+            data-title="D Celtic minor"
+            data-subtitle="9 нот / в наличии"
+            data-scale="D Celtic minor"
+            data-material="Нитрированная сталь"
+            data-diameter="53 см"
+            data-finish="Теплая бронза / ручная полировка"
+            data-build="30–45 дней"
+            data-tone="146.83"
+            data-notes="146.83,220,293.66,349.23"
+            data-note-labels="D3 · A3 · C4 · D4"
+            data-image="./assets/hang-mask.png"
+          >
+            <a class="hang-visual visual-bronze detail-trigger" href="./hang-d-celtic-minor.html" aria-label="Открыть карточку D Celtic minor">
+              <img src="./assets/hang-mask.png" alt="Хэндпан D Celtic minor" />
+            </a>
+            <div class="card-meta">
+              <p>9 нот / в наличии</p>
+              <h3>D Celtic minor</h3>
+              <div class="card-actions">
+                <button class="listen-btn" type="button" aria-label="Послушать D Celtic minor" title="Послушать">
+                  <svg class="sound-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 9v6h4l5 4V5L8 9H4Z"></path>
+                    <path d="M16 8.5a5 5 0 0 1 0 7"></path>
+                    <path d="M18.5 6a8 8 0 0 1 0 12"></path>
+                  </svg>
+                  <span class="visually-hidden">Послушать хэндпан</span>
+                </button>
+                <a class="video-btn" href="./hang-d-celtic-minor.html#video">Смотреть видео</a>
+                <a class="detail-btn" href="./hang-d-celtic-minor.html">Подробнее</a>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="hang-card"
+            data-index="HF / 002"
+            data-title="D Celtic minor (F3+G3)"
+            data-subtitle="11 нот / расширенный бас"
+            data-scale="D Celtic minor F3 G3"
+            data-material="Закаленная сталь"
+            data-diameter="54 см"
+            data-finish="Сатиновая латунь / мягкий край"
+            data-build="35–50 дней"
+            data-tone="146.83"
+            data-notes="174.61,196,220,293.66"
+            data-note-labels="F3 · G3 · A3 · D4"
+            data-image="./assets/hang-maeoup.png"
+          >
+            <a class="hang-visual visual-steel detail-trigger" href="./hang-d-celtic-minor-11.html" aria-label="Открыть карточку D Celtic minor (F3+G3)">
+              <img src="./assets/hang-maeoup.png" alt="Хэндпан D Celtic minor (F3+G3)" />
+            </a>
+            <div class="card-meta">
+              <p>11 нот / расширенный бас</p>
+              <h3>D Celtic minor (F3+G3)</h3>
+              <div class="card-actions">
+                <button class="listen-btn" type="button" aria-label="Послушать D Celtic minor (F3+G3)" title="Послушать">
+                  <svg class="sound-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 9v6h4l5 4V5L8 9H4Z"></path>
+                    <path d="M16 8.5a5 5 0 0 1 0 7"></path>
+                    <path d="M18.5 6a8 8 0 0 1 0 12"></path>
+                  </svg>
+                  <span class="visually-hidden">Послушать хэндпан</span>
+                </button>
+                <a class="video-btn" href="./hang-d-celtic-minor-11.html#video">Смотреть видео</a>
+                <a class="detail-btn" href="./hang-d-celtic-minor-11.html">Подробнее</a>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="hang-card"
+            data-index="HF / 003"
+            data-title="D Kurd minor"
+            data-subtitle="9 нот / глубокий строй"
+            data-scale="D Kurd minor"
+            data-material="Нитрированная сталь"
+            data-diameter="53 см"
+            data-finish="Темное золото / глубокий обод"
+            data-build="30–45 дней"
+            data-tone="146.83"
+            data-notes="146.83,220,293.66,349.23"
+            data-note-labels="D3 · A3 · D4 · F4"
+            data-image="./assets/hang-map.png"
+          >
+            <a class="hang-visual visual-ember detail-trigger" href="./hang-d-kurd-minor.html" aria-label="Открыть карточку D Kurd minor">
+              <img src="./assets/hang-map.png" alt="Хэндпан D Kurd minor" />
+            </a>
+            <div class="card-meta">
+              <p>9 нот / глубокий строй</p>
+              <h3>D Kurd minor</h3>
+              <div class="card-actions">
+                <button class="listen-btn" type="button" aria-label="Послушать D Kurd minor" title="Послушать">
+                  <svg class="sound-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 9v6h4l5 4V5L8 9H4Z"></path>
+                    <path d="M16 8.5a5 5 0 0 1 0 7"></path>
+                    <path d="M18.5 6a8 8 0 0 1 0 12"></path>
+                  </svg>
+                  <span class="visually-hidden">Послушать хэндпан</span>
+                </button>
+                <a class="video-btn" href="./hang-d-kurd-minor.html#video">Смотреть видео</a>
+                <a class="detail-btn" href="./hang-d-kurd-minor.html">Подробнее</a>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="hang-card"
+            data-index="HF / 004"
+            data-title="D Aegean"
+            data-subtitle="13 нот / широкий диапазон"
+            data-scale="D Aegean"
+            data-material="Нитрированная сталь"
+            data-diameter="52 см"
+            data-finish="Мягкая бронза / сатин"
+            data-build="В наличии"
+            data-tone="146.83"
+            data-notes="146.83,220,293.66,369.99"
+            data-note-labels="D3 · A3 · D4 · F#4"
+            data-image="./assets/hang-mask.png"
+          >
+            <a class="hang-visual visual-bronze detail-trigger" href="./hang-d-aegean.html" aria-label="Открыть карточку D Aegean">
+              <img src="./assets/hang-mask.png" alt="Хэндпан D Aegean" />
+            </a>
+            <div class="card-meta">
+              <p>13 нот / широкий диапазон</p>
+              <h3>D Aegean</h3>
+              <div class="card-actions">
+                <button class="listen-btn" type="button" aria-label="Послушать D Aegean" title="Послушать">
+                  <svg class="sound-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 9v6h4l5 4V5L8 9H4Z"></path>
+                    <path d="M16 8.5a5 5 0 0 1 0 7"></path>
+                    <path d="M18.5 6a8 8 0 0 1 0 12"></path>
+                  </svg>
+                  <span class="visually-hidden">Послушать хэндпан</span>
+                </button>
+                <a class="video-btn" href="./hang-d-aegean.html#video">Смотреть видео</a>
+                <a class="detail-btn" href="./hang-d-aegean.html">Подробнее</a>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="hang-card"
+            data-index="HF / 005"
+            data-title="B Celtic"
+            data-subtitle="9 нот / мягкий минор"
+            data-scale="B Celtic"
+            data-material="Закаленная сталь"
+            data-diameter="54 см"
+            data-finish="Светлая латунь / ручной обод"
+            data-build="В наличии"
+            data-tone="123.47"
+            data-notes="123.47,185,246.94,293.66"
+            data-note-labels="B2 · F#3 · B3 · D4"
+            data-image="./assets/hang-maeoup.png"
+          >
+            <a class="hang-visual visual-steel detail-trigger" href="./hang-b-celtic.html" aria-label="Открыть карточку B Celtic">
+              <img src="./assets/hang-maeoup.png" alt="Хэндпан B Celtic" />
+            </a>
+            <div class="card-meta">
+              <p>9 нот / мягкий минор</p>
+              <h3>B Celtic</h3>
+              <div class="card-actions">
+                <button class="listen-btn" type="button" aria-label="Послушать B Celtic" title="Послушать">
+                  <svg class="sound-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 9v6h4l5 4V5L8 9H4Z"></path>
+                    <path d="M16 8.5a5 5 0 0 1 0 7"></path>
+                    <path d="M18.5 6a8 8 0 0 1 0 12"></path>
+                  </svg>
+                  <span class="visually-hidden">Послушать хэндпан</span>
+                </button>
+                <a class="video-btn" href="./hang-b-celtic.html#video">Смотреть видео</a>
+                <a class="detail-btn" href="./hang-b-celtic.html">Подробнее</a>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="hang-card"
+            data-index="HF / 006"
+            data-title="F Pygmy"
+            data-subtitle="9 нот / теплый камерный"
+            data-scale="F Pygmy"
+            data-material="Нитрированная сталь"
+            data-diameter="53 см"
+            data-finish="Темное золото / глубокий кант"
+            data-build="В наличии"
+            data-tone="174.61"
+            data-notes="174.61,261.63,349.23,392"
+            data-note-labels="F3 · C4 · F4 · G4"
+            data-image="./assets/hang-map.png"
+          >
+            <a class="hang-visual visual-ember detail-trigger" href="./hang-f-pygmy.html" aria-label="Открыть карточку F Pygmy">
+              <img src="./assets/hang-map.png" alt="Хэндпан F Pygmy" />
+            </a>
+            <div class="card-meta">
+              <p>9 нот / теплый камерный</p>
+              <h3>F Pygmy</h3>
+              <div class="card-actions">
+                <button class="listen-btn" type="button" aria-label="Послушать F Pygmy" title="Послушать">
+                  <svg class="sound-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 9v6h4l5 4V5L8 9H4Z"></path>
+                    <path d="M16 8.5a5 5 0 0 1 0 7"></path>
+                    <path d="M18.5 6a8 8 0 0 1 0 12"></path>
+                  </svg>
+                  <span class="visually-hidden">Послушать хэндпан</span>
+                </button>
+                <a class="video-btn" href="./hang-f-pygmy.html#video">Смотреть видео</a>
+                <a class="detail-btn" href="./hang-f-pygmy.html">Подробнее</a>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="hang-card"
+            data-index="HF / 007"
+            data-title="F2 low Pygmy"
+            data-subtitle="low / глубокий бас"
+            data-scale="F2 low Pygmy"
+            data-material="Нитрированная сталь"
+            data-diameter="54 см"
+            data-finish="Темное золото / сатин"
+            data-build="В наличии"
+            data-tone="87.31"
+            data-notes="87.31,174.61,261.63,349.23"
+            data-note-labels="F2 · F3 · C4 · F4"
+            data-image="./assets/hang-mask.png"
+          >
+            <a class="hang-visual visual-bronze detail-trigger" href="./hang-f2-low-pygmy.html" aria-label="Открыть карточку F2 low Pygmy">
+              <img src="./assets/hang-mask.png" alt="Хэндпан F2 low Pygmy" />
+            </a>
+            <div class="card-meta">
+              <p>low / глубокий бас</p>
+              <h3>F2 low Pygmy</h3>
+              <div class="card-actions">
+                <button class="listen-btn" type="button" aria-label="Послушать F2 low Pygmy" title="Послушать">
+                  <svg class="sound-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 9v6h4l5 4V5L8 9H4Z"></path>
+                    <path d="M16 8.5a5 5 0 0 1 0 7"></path>
+                    <path d="M18.5 6a8 8 0 0 1 0 12"></path>
+                  </svg>
+                  <span class="visually-hidden">Послушать хэндпан</span>
+                </button>
+                <a class="video-btn" href="./hang-f2-low-pygmy.html#video">Смотреть видео</a>
+                <a class="detail-btn" href="./hang-f2-low-pygmy.html">Подробнее</a>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="hang-card"
+            data-index="HF / 008"
+            data-title="E Kurd"
+            data-subtitle="9 нот / плотный минор"
+            data-scale="E Kurd"
+            data-material="Закаленная сталь"
+            data-diameter="53 см"
+            data-finish="Глубокая бронза / ручная полировка"
+            data-build="В наличии"
+            data-tone="164.81"
+            data-notes="164.81,246.94,329.63,392"
+            data-note-labels="E3 · B3 · E4 · G4"
+            data-image="./assets/hang-maeoup.png"
+          >
+            <a class="hang-visual visual-steel detail-trigger" href="./hang-e-kurd.html" aria-label="Открыть карточку E Kurd">
+              <img src="./assets/hang-maeoup.png" alt="Хэндпан E Kurd" />
+            </a>
+            <div class="card-meta">
+              <p>9 нот / плотный минор</p>
+              <h3>E Kurd</h3>
+              <div class="card-actions">
+                <button class="listen-btn" type="button" aria-label="Послушать E Kurd" title="Послушать">
+                  <svg class="sound-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 9v6h4l5 4V5L8 9H4Z"></path>
+                    <path d="M16 8.5a5 5 0 0 1 0 7"></path>
+                    <path d="M18.5 6a8 8 0 0 1 0 12"></path>
+                  </svg>
+                  <span class="visually-hidden">Послушать хэндпан</span>
+                </button>
+                <a class="video-btn" href="./hang-e-kurd.html#video">Смотреть видео</a>
+                <a class="detail-btn" href="./hang-e-kurd.html">Подробнее</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <button class="show-more-btn" type="button" aria-label="Показать еще хэндпаны">Показать еще</button>
+      </section>
+
+      <section class="video-gallery" id="video" aria-label="Видео галерея YouTube">
+        <div class="video-gallery-head">
+          <p class="kicker">youtube gallery</p>
+          <h2>Видео галерея</h2>
+        </div>
+        <div class="youtube-grid">
+          <article class="youtube-card">
+            <div class="youtube-frame">
+              <iframe
+                src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+                title="Steel Balance live session"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <p>Live session / handpan sound</p>
+          </article>
+
+          <article class="youtube-card">
+            <div class="youtube-frame">
+              <iframe
+                src="https://www.youtube.com/embed/ysz5S6PUM-U"
+                title="Steel Balance workshop process"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <p>Workshop process / tuning</p>
+          </article>
+
+          <article class="youtube-card">
+            <div class="youtube-frame">
+              <iframe
+                src="https://www.youtube.com/embed/jNQXAC9IVRw"
+                title="Steel Balance instrument demo"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <p>Instrument demo / available scales</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="clients" id="clients" aria-label="Довольные клиенты">
+        <div class="clients-head">
+          <p class="kicker">voices</p>
+          <h2>Довольные клиенты</h2>
+        </div>
+        <div class="client-grid">
+          <article class="client-card">
+            <img class="client-photo" src="./assets/client-live-photo.png" alt="Клиент играет на хэндпане" />
+            <div class="client-meta">
+              <h3>Алексей Миронов</h3>
+              <span>музыкант</span>
+            </div>
+            <p>
+              “Инструмент звучит ровно и глубоко. На концертах D Kurd держит зал
+              мягко, без лишней резкости.”
+            </p>
+          </article>
+
+          <article class="client-card">
+            <img class="client-photo" src="./assets/master-client-photo.jpg" alt="Музыкант с хэндпаном" />
+            <div class="client-meta">
+              <h3>Мария Север</h3>
+              <span>саундхилер</span>
+            </div>
+            <p>
+              “Очень чистые обертона. Хэндпан легко входит в практику и не
+              спорит с голосом.”
+            </p>
+          </article>
+
+          <article class="client-card">
+            <img class="client-photo" src="./assets/master-photo.jpg" alt="Хэндпан в мастерской" />
+            <div class="client-meta">
+              <h3>Илья Коваль</h3>
+              <span>любитель</span>
+            </div>
+            <p>
+              “Брал первый инструмент для дома. Мастер помог выбрать строй, и
+              теперь играю почти каждый вечер.”
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="custom" id="custom">
+        <div>
+          <p class="kicker">custom build</p>
+          <h2>Заказать хэндпан любого строя.</h2>
+        </div>
+        <div class="custom-panel">
+          <p>
+            Подберём строй под вашу руку, голос, практику или сцену: Kurd, Celtic,
+            Integral, Hijaz, Pygmy, Annaziska, Low Pygmy и авторские схемы.
+          </p>
+          <form>
+            <label>
+              Желаемый строй
+              <input type="text" placeholder="Например: D Kurd 10 / F Pygmy" />
+            </label>
+            <label>
+              Контакт
+              <input type="text" placeholder="Telegram, WhatsApp или телефон" />
+            </label>
+            <button class="submit-btn" type="button">Отправить запрос</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="contacts" id="contacts" aria-label="Контакты">
+        <div>
+          <p class="kicker">contacts</p>
+          <h2>Связаться с мастерской</h2>
+        </div>
+        <div class="contact-list">
+          <a class="contact-link" href="https://maps.google.com/?q=Москва" target="_blank" rel="noreferrer">
+            <span>Адрес</span>
+            <strong>Москва, мастерская по записи</strong>
+          </a>
+          <a class="contact-link" href="https://t.me/" target="_blank" rel="noreferrer">
+            <span>Telegram</span>
+            <strong>@steelbalance</strong>
+          </a>
+          <a class="contact-link" href="https://instagram.com/" target="_blank" rel="noreferrer">
+            <span>Instagram</span>
+            <strong>@steelbalance.handpan</strong>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Steel balance / handpan workshop</span>
+      <span>Москва / заказы по миру</span>
+    </footer>
+
+    <script src="./script.js?v=12"></script>
+  </body>
+</html>
