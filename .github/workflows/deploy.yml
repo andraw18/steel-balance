@@ -1,0 +1,121 @@
+name: Deploy Steel Balance
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "**.html"
+      - "styles.css"
+      - "script.js"
+      - "assets/**"
+      - "scripts/**"
+      - ".github/workflows/deploy.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: steel-balance-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: production
+      url: https://steel-balance.ru
+    env:
+      SITE_URL: https://steel-balance.ru
+    steps:
+      - name: Check out source
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+
+      - name: Check deployment configuration
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          FTP_SERVER_DIR: ${{ secrets.FTP_SERVER_DIR }}
+        shell: bash
+        run: |
+          missing=0
+          for name in FTP_SERVER FTP_USERNAME FTP_PASSWORD FTP_SERVER_DIR; do
+            if [ -z "${!name}" ]; then
+              echo "::error::Missing GitHub secret: $name"
+              missing=1
+            fi
+          done
+          if [ "$missing" != 0 ]; then exit 1; fi
+          if [[ "$FTP_SERVER_DIR" != */ ]]; then
+            echo "::error::FTP_SERVER_DIR must end with a slash"
+            exit 1
+          fi
+
+      - name: Validate and prepare release
+        run: |
+          node --check script.js
+          python3 -m unittest discover -s scripts -p 'test_*.py'
+          python3 scripts/build.py --version "$GITHUB_SHA"
+
+      - name: Verify scoped hosting directory before writing
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          FTP_SERVER_DIR: ${{ secrets.FTP_SERVER_DIR }}
+        run: python3 scripts/check_host.py
+
+      - name: Upload media first
+        uses: SamKirkland/FTP-Deploy-Action@110f9186c050f71550953127052e77650219c287 # v4.4.0
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          security: strict
+          local-dir: ./dist/assets/
+          server-dir: ${{ secrets.FTP_SERVER_DIR }}assets/
+          state-name: .steel-balance-assets-state.json
+          dangerous-clean-slate: false
+          timeout: 120000
+          log-level: minimal
+
+      - name: Upload pages and release marker
+        uses: SamKirkland/FTP-Deploy-Action@110f9186c050f71550953127052e77650219c287 # v4.4.0
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          security: strict
+          local-dir: ./dist/root/
+          server-dir: ${{ secrets.FTP_SERVER_DIR }}
+          state-name: .steel-balance-pages-state.json
+          dangerous-clean-slate: false
+          timeout: 120000
+          log-level: minimal
+
+      - name: Verify published release
+        shell: bash
+        run: |
+          published=0
+          for attempt in {1..12}; do
+            version="$(curl --fail --silent --show-error --max-time 20 "$SITE_URL/deploy-version.txt?rev=$GITHUB_SHA" || true)"
+            if [ "$version" = "$GITHUB_SHA" ]; then
+              published=1
+              break
+            fi
+            sleep 5
+          done
+          if [ "$published" != 1 ]; then
+            echo "::error::The domain is not serving this release"
+            exit 1
+          fi
+          for path in / /atelier.html /hang-e-kurd.html /assets/instruments/e-kurd-demo.mp4 /assets/workshop/master-at-work.jpg; do
+            curl --fail --silent --show-error --head --retry 3 --max-time 20 "$SITE_URL$path" > /dev/null
+          done
+          printf 'Published [%s](%s) at commit %s\n' "$SITE_URL" "$SITE_URL" "$GITHUB_SHA" >> "$GITHUB_STEP_SUMMARY"

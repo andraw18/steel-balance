@@ -7204,3 +7204,439 @@ iframe {
     font-size: 11px !important;
   }
 }
+
+/* Album photography and instrument media */
+.catalog .catalog-instrument[hidden],
+.catalog .show-more-btn[hidden] {
+  display: none !important;
+}
+
+.catalog .catalog-instrument .hang-visual {
+  overflow: hidden;
+  border-radius: 0 !important;
+  background: transparent !important;
+}
+
+.catalog .catalog-instrument .hang-visual::before {
+  content: none;
+}
+
+.catalog .catalog-instrument .hang-visual img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+  filter: none !important;
+  transform: none !important;
+}
+
+.catalog .catalog-instrument .card-meta {
+  inset: auto !important;
+  min-width: 0;
+}
+
+.catalog .catalog-instrument .card-actions {
+  display: grid !important;
+  grid-template-columns: 44px minmax(0, 1fr);
+  gap: 8px !important;
+}
+
+.catalog .catalog-instrument .listen-btn {
+  width: 44px !important;
+  min-width: 44px !important;
+}
+
+.catalog .catalog-instrument .video-btn {
+  display: inline-flex !important;
+  justify-content: center;
+  text-align: center;
+  min-width: 0 !important;
+  min-height: 44px !important;
+  padding-inline: 8px !important;
+  letter-spacing: 0 !important;
+}
+
+.catalog .catalog-instrument .detail-btn {
+  grid-column: 1 / -1;
+  box-sizing: border-box;
+}
+
+.instrument-detail .detail-main-media {
+  position: relative;
+  min-height: 0 !important;
+  background: #0a0a0a;
+}
+
+.instrument-detail .detail-main-media > img,
+.instrument-detail .detail-main-video {
+  position: absolute;
+  inset: 0;
+  width: 100% !important;
+  height: 100%;
+  max-height: none !important;
+  object-fit: contain;
+  filter: none;
+}
+
+.instrument-detail .detail-thumb img {
+  position: absolute;
+  inset: 0;
+  object-fit: contain;
+  filter: none;
+}
+
+.detail-play-icon {
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  padding: 4px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.72);
+  color: #e2e2e2;
+  fill: currentColor;
+}
+
+.instrument-source {
+  display: block;
+  width: fit-content;
+  margin-top: 16px;
+  color: var(--metallic);
+  font-size: 13px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+@media (min-width: 981px) {
+  .instrument-detail .detail-thumbs {
+    grid-auto-rows: auto !important;
+    align-content: start;
+  }
+
+  .instrument-detail .detail-thumb {
+    height: clamp(62px, 12svh, 110px) !important;
+  }
+}
+
+@media (max-width: 980px) {
+  .instrument-detail .detail-thumbs {
+    grid-template-columns: repeat(auto-fit, minmax(54px, 1fr)) !important;
+  }
+}
+
+@media (max-width: 720px) {
+  .catalog #instrument-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+}
+
+/* Workshop portrait and native photo carousel */
+.atelier-page {
+  padding-top: 0;
+}
+
+.atelier-page .atelier-hero {
+  min-height: calc(100svh - 48px) !important;
+  padding: 120px clamp(20px, 5%, 76px) 56px !important;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+  grid-template-areas: "intro portrait" !important;
+  gap: 32px 48px !important;
+  align-content: center;
+}
+
+.atelier-intro {
+  grid-area: intro;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 40px;
+  min-width: 0;
+}
+
+.atelier-intro .atelier-title,
+.atelier-intro .atelier-quote {
+  width: 100%;
+  margin: 0 !important;
+  text-align: left;
+}
+
+.atelier-page .atelier-title h1 {
+  max-width: 100% !important;
+  font-size: 64px !important;
+  font-weight: 500 !important;
+  line-height: 1.08 !important;
+}
+
+.atelier-page .master-portrait {
+  min-width: 0;
+  min-height: 0 !important;
+  height: min(65svh, 620px);
+  margin: 0;
+  filter: none !important;
+  background: transparent !important;
+}
+
+.atelier-page .master-portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 64% center !important;
+  filter: none !important;
+  animation: none !important;
+  transform: none !important;
+}
+
+.atelier-page .atelier-title,
+.atelier-page .master-portrait,
+.atelier-page .atelier-quote {
+  animation: none !important;
+}
+
+.atelier-page .master-portrait::after {
+  content: none;
+}
+
+.atelier-page .atelier-quote {
+  min-width: 0;
+  padding: 0 !important;
+  background: transparent !important;
+}
+
+.atelier-page .atelier-quote p {
+  font-size: 24px;
+  line-height: 1.3;
+  letter-spacing: 0;
+}
+
+.atelier-page .atelier-process h2 {
+  font-size: 32px !important;
+  font-weight: 500 !important;
+  line-height: 1.15 !important;
+}
+
+.session-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #080808;
+}
+
+.custom-panel > .submit-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  margin-top: 24px;
+  padding: 14px 24px;
+  text-align: center;
+}
+
+.workshop-gallery {
+  --gallery-photo-height: min(60svh, 600px);
+  min-width: 0;
+  padding: 96px clamp(20px, 5%, 76px);
+  border-top: 1px solid var(--section-divider);
+  background: #050505;
+  color: var(--metallic);
+}
+
+.workshop-gallery-heading {
+  display: block;
+  margin-bottom: 36px;
+}
+
+.workshop-gallery-heading h2 {
+  margin: 0;
+  font-size: 48px;
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: 0;
+}
+
+.workshop-gallery-track {
+  position: relative;
+  display: flex;
+  gap: 24px;
+  min-width: 0;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.workshop-gallery-track::-webkit-scrollbar {
+  display: none;
+}
+
+.workshop-gallery-track::after {
+  content: "";
+  flex: 0 0 max(0px, calc(100% - var(--last-slide-width, 0px) - 24px));
+}
+
+.workshop-slide {
+  flex: 0 0 auto;
+  width: min(calc(var(--gallery-photo-height) * var(--photo-ratio, 0.75)), 100%);
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  gap: 16px;
+  min-width: 0;
+  height: calc(var(--gallery-photo-height) + 35px);
+  margin: 0;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+
+.workshop-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: contain;
+}
+
+.workshop-slide figcaption {
+  color: #999;
+  font-size: 13px;
+  line-height: 1.4;
+  letter-spacing: 0;
+}
+
+.workshop-gallery-footer {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 24px;
+  min-height: 72px;
+}
+
+.workshop-gallery-count {
+  min-width: 64px;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.workshop-gallery-progress {
+  height: 1px;
+  overflow: hidden;
+  background: #292929;
+}
+
+.workshop-gallery-progress span {
+  display: block;
+  width: 20%;
+  height: 100%;
+  background: #b5b5b5;
+  transition: width 240ms ease;
+}
+
+.workshop-gallery-controls {
+  display: flex;
+  gap: 8px;
+}
+
+.gallery-arrow {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.gallery-arrow img {
+  width: 24px;
+  height: 24px;
+  filter: invert(0.75);
+}
+
+.gallery-arrow:hover:not(:disabled) img {
+  filter: invert(1);
+}
+
+.gallery-arrow:disabled {
+  opacity: 0.25;
+  cursor: default;
+}
+
+.gallery-arrow:focus-visible,
+.workshop-gallery-track:focus-visible {
+  outline: 1px solid #b5b5b5;
+  outline-offset: 4px;
+}
+
+@media (max-width: 980px) {
+  .atelier-page .atelier-hero {
+    min-height: auto !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-areas: "intro" "portrait" !important;
+  }
+
+  .atelier-page .master-portrait {
+    height: min(56svh, 580px);
+  }
+}
+
+@media (max-width: 720px) {
+  .atelier-page .atelier-hero {
+    padding-top: 104px !important;
+    row-gap: 24px !important;
+  }
+
+  .atelier-page .atelier-title h1 {
+    font-size: 40px !important;
+  }
+
+  .workshop-gallery {
+    padding-block: 64px;
+  }
+
+  .workshop-gallery-heading {
+    display: block;
+    margin-bottom: 24px;
+  }
+
+  .workshop-gallery-heading h2 {
+    font-size: 32px;
+  }
+
+  .workshop-gallery-footer {
+    gap: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .workshop-gallery-progress span {
+    transition: none;
+  }
+}
+
+.site-header .home-link {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-width: 0;
+  white-space: nowrap;
+}
+
+.home-link img {
+  flex: 0 0 16px;
+  width: 16px;
+  height: 16px;
+  filter: none;
+}
+
+@media (max-width: 720px) {
+  .site-header .home-link {
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+    justify-self: end !important;
+    min-height: 38px !important;
+    padding-inline: 12px !important;
+    font-size: 10px !important;
+    letter-spacing: 0 !important;
+  }
+}

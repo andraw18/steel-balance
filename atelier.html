@@ -8,14 +8,14 @@
       name="description"
       content="О мастерской Steel Balance: ручная ковка хэндпанов, настройка строев и связь с мастером."
     />
-    <link rel="stylesheet" href="./styles.css?v=44" />
+    <link rel="stylesheet" href="./styles.css?v=47" />
   </head>
   <body>
     <header class="site-header">
       <a class="brand" href="./index.html#top" aria-label="Steel Balance">
         <img class="brand-logo" src="./assets/steel-balance-logo.png" alt="" />
-        <span class="brand-name">Steel balance / handpan workshop</span>
-        <span class="brand-hover">Steel balance / handpan workshop</span>
+        <span class="brand-name">Steel Balance / handpan workshop</span>
+        <span class="brand-hover">Steel Balance / handpan workshop</span>
       </a>
       <nav class="site-nav" aria-label="Навигация">
         <a href="./atelier.html">Мастерская</a>
@@ -24,24 +24,28 @@
         <a href="./index.html#clients">Отзывы</a>
         <a href="./index.html#contacts">Контакты</a>
       </nav>
-      <a class="nav-cta" href="./index.html#custom">Заказать</a>
+      <a class="nav-cta home-link" href="./index.html">
+        <img src="./assets/icons/arrow-left.svg" alt="" width="16" height="16" />
+        <span>На главную</span>
+      </a>
     </header>
 
     <main class="atelier-page">
       <section class="atelier-hero" aria-labelledby="atelierTitle">
-        <div class="atelier-title">
-          <p class="kicker">Steel Balance</p>
-          <h1 id="atelierTitle">Мастерская</h1>
+        <div class="atelier-intro">
+          <div class="atelier-title">
+            <h1 id="atelierTitle">Мастерская</h1>
+          </div>
+          <blockquote class="atelier-quote">
+            <p>«Хороший хэндпан не должен спорить с тишиной. Он должен продолжать её».</p>
+            <cite>Steel Balance</cite>
+          </blockquote>
         </div>
 
         <figure class="master-portrait">
-          <img src="./assets/master-client-photo.jpg" alt="Мастер Steel Balance с хэндпаном" />
+          <img src="./assets/workshop/master-at-work.jpg" alt="Мастер за работой над хэндпаном" width="1290" height="720" fetchpriority="high" />
         </figure>
 
-        <blockquote class="atelier-quote">
-          <p>“Хороший хэндпан не должен спорить с тишиной. Он должен продолжать ее.”</p>
-          <cite>Steel Balance</cite>
-        </blockquote>
       </section>
 
       <section class="atelier-story" aria-label="Описание мастерской">
@@ -50,18 +54,53 @@
         </div>
         <div class="story-copy">
           <p>
-            Мы делаем хэндпаны малыми партиями: формуем чашу, стабилизируем металл
-            огнем и доводим каждую ноту до устойчивого, живого сустейна.
+            Делаем хэндпаны небольшими партиями. Формуем сферу, обрабатываем металл
+            и настраиваем каждую ноту вручную.
           </p>
           <p>
-            В мастерской нет поточного производства. Каждый инструмент проходит
-            ручную работу с куполом, термообработку, несколько циклов настройки и
-            финальное прослушивание в комнате.
+            Перед тем как отдать инструмент, проверяем строй и звучание всех нот.
+            Помогаем выбрать хэндпан для первых занятий, сцены, записи или практики.
           </p>
-          <p>
-            Мы подбираем строй под тело, голос и задачу: сцену, медитативную
-            практику, запись, дом или первый личный инструмент.
-          </p>
+        </div>
+      </section>
+
+      <section class="workshop-gallery" aria-labelledby="workshopGalleryTitle" aria-roledescription="Карусель">
+        <div class="workshop-gallery-heading">
+          <h2 id="workshopGalleryTitle">В мастерской</h2>
+        </div>
+        <div class="workshop-gallery-track" id="workshopPhotos" tabindex="0" aria-label="Фотографии мастерской">
+          <figure class="workshop-slide" style="--photo-ratio: 0.75" role="group" aria-roledescription="Слайд" aria-label="1 из 5">
+            <img src="./assets/workshop/forming-tool-editorial.jpg" alt="Станок ротационной вытяжки в мастерской" loading="lazy" width="1080" height="1440" />
+            <figcaption>Ротационная вытяжка</figcaption>
+          </figure>
+          <figure class="workshop-slide" style="--photo-ratio: 0.5625" role="group" aria-roledescription="Слайд" aria-label="2 из 5">
+            <img src="./assets/workshop/forming-process-editorial.jpg" alt="Инструмент у поверхности металлической сферы на станке" loading="lazy" width="810" height="1440" />
+            <figcaption>Работа с металлом</figcaption>
+          </figure>
+          <figure class="workshop-slide" style="--photo-ratio: 1.5789" role="group" aria-roledescription="Слайд" aria-label="3 из 5">
+            <img src="./assets/workshop/forming-shell-editorial.jpg" alt="Сфера хэндпана в мастерской до окончательной отделки" loading="lazy" width="1440" height="912" />
+            <figcaption>Форма сферы</figcaption>
+          </figure>
+          <figure class="workshop-slide" style="--photo-ratio: 0.75" role="group" aria-roledescription="Слайд" aria-label="4 из 5">
+            <img src="./assets/workshop/assembly-editorial.jpg" alt="Сферы хэндпана зафиксированы зажимами при склейке" loading="lazy" width="1080" height="1440" />
+            <figcaption>Склейка сфер</figcaption>
+          </figure>
+          <figure class="workshop-slide" style="--photo-ratio: 0.75" role="group" aria-roledescription="Слайд" aria-label="5 из 5">
+            <img src="./assets/workshop/recording-editorial.jpg" alt="Свет и оборудование для съёмки инструментов в мастерской" loading="lazy" width="1080" height="1440" />
+            <figcaption>Съёмка инструментов</figcaption>
+          </figure>
+        </div>
+        <div class="workshop-gallery-footer">
+          <output class="workshop-gallery-count" aria-live="polite" aria-atomic="true">01 / 05</output>
+          <div class="workshop-gallery-progress" aria-hidden="true"><span></span></div>
+          <div class="workshop-gallery-controls">
+            <button type="button" class="gallery-arrow" data-direction="-1" aria-controls="workshopPhotos" aria-label="Предыдущее фото" title="Предыдущее фото" disabled>
+              <img src="./assets/icons/arrow-left.svg" alt="" width="24" height="24" />
+            </button>
+            <button type="button" class="gallery-arrow" data-direction="1" aria-controls="workshopPhotos" aria-label="Следующее фото" title="Следующее фото">
+              <img src="./assets/icons/arrow-right.svg" alt="" width="24" height="24" />
+            </button>
+          </div>
         </div>
       </section>
 
@@ -69,26 +108,26 @@
         <article>
           <span>01</span>
           <h2>Форма</h2>
-          <p>Купол вытягивается вручную, чтобы металл получил правильное напряжение.</p>
+          <p>Формуем сферу и подготавливаем поля будущих нот.</p>
         </article>
         <article>
           <span>02</span>
           <h2>Огонь</h2>
-          <p>Закалка и отпуск помогают инструменту держать строй и мягкий отклик.</p>
+          <p>Термообработка снимает напряжение в металле и помогает сохранить строй.</p>
         </article>
         <article>
           <span>03</span>
-          <h2>Слух</h2>
-          <p>Каждая нота настраивается по основному тону, октаве и квинте.</p>
+          <h2>Настройка</h2>
+          <p>Настраиваем основной тон, октаву и квинту каждой ноты.</p>
         </article>
       </section>
 
       <section class="atelier-cta" aria-label="Связаться с мастером">
-        <p>Можно приехать, послушать строи и выбрать инструмент не по таблице, а телом.</p>
+        <p>Приезжайте послушать инструменты и выбрать свой строй. Встреча по записи.</p>
         <a class="master-link" href="./index.html#contacts">Связаться с мастером</a>
       </section>
     </main>
 
-    <script src="./script.js?v=12"></script>
+    <script src="./script.js?v=15"></script>
   </body>
 </html>

@@ -1,0 +1,37 @@
+{
+  "tool": "image_gen",
+  "prompt": "Use case: lighting-weather / photographic color grading. Edit the supplied real photograph of the Steel Balance handpan workshop. Only apply restrained editorial photographic processing: neutral charcoal blacks, soft silver-gray highlights, slight desaturation of incidental wall colors, natural warm bronze of the metal retained, balanced exposure with clearly readable shadow detail, gentle local clarity and subtle photographic grain. This is a genuine documentary workshop image, not a reconstruction. Strictly preserve original composition, exact camera perspective, tools, wall marks, instrument outline, every note and clamp, background items, and any people. Do not remove, move, replace, add or redesign objects, do not clean up the room, do not invent machinery, do not change shapes. No dramatic darkening, fake blur, glow, vignette, text, gradients or new lighting sources. Preserve image orientation and framing. Output one processed photo.",
+  "images": [
+    {
+      "original": "forming-tool.jpg",
+      "processed": "forming-tool-editorial.jpg",
+      "source": "https://t.me/steelbalance/44"
+    },
+    {
+      "original": "forming-process.jpg",
+      "processed": "forming-process-editorial.jpg",
+      "source": "https://t.me/steelbalance/45"
+    },
+    {
+      "original": "forming-shell.jpg",
+      "processed": "forming-shell-editorial.jpg",
+      "source": "https://t.me/steelbalance/46"
+    },
+    {
+      "original": "assembly.jpg",
+      "processed": "assembly-editorial.jpg",
+      "source": "https://t.me/steelbalance/87"
+    },
+    {
+      "original": "recording.jpg",
+      "processed": "recording-editorial.jpg",
+      "source": "https://t.me/steelbalance/55"
+    }
+  ],
+  "portrait": {
+    "file": "master-at-work.jpg",
+    "source": "../about-video.mp4",
+    "timeSeconds": 0.3,
+    "method": "ffmpeg frame extraction"
+  }
+}
